@@ -48,4 +48,4 @@ To dive deeper into DeepSlyme's architecture and usage, please refer to our offi
 
 ## License
 
-This project is licensed under the Apache-2.0 License.
+This project is licensed under the [MIT License](LICENSE).

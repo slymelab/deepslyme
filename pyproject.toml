@@ -14,7 +14,7 @@ dynamic = ["version"]
 description = "DeepSlyme is a powerful LLM training framework built natively on Slyme."
 readme = "README.md"
 authors = [{ name = "The SlymeLab Team" }]
-license = { text = "Apache-2.0" }
+license = "MIT"
 classifiers = [
     "Programming Language :: Python :: 3",
     "Programming Language :: Python :: 3 :: Only",
@@ -37,6 +37,11 @@ Homepage = "https://github.com/slymelab/deepslyme"
 
 [tool.hatch.build.targets.wheel]
 packages = ["src/deepslyme"]
+core-metadata-version = "2.4"
+
+[tool.hatch.build.targets.sdist]
+core-metadata-version = "2.4"
+exclude = ["/docs/node_modules"]
 
 [tool.ruff]
 target-version = "py310"
